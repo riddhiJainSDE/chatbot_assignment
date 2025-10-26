@@ -1,0 +1,9 @@
+# Ignore local model folder
+phi2_model/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
